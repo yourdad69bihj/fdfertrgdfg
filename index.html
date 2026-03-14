@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SUBWAY MOD | MAX STATS</title>
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; text-align: center; padding: 40px; }
+        .mod-box { border: 2px solid #ffcc00; padding: 20px; border-radius: 15px; display: inline-block; }
+        h1 { color: #ffcc00; text-shadow: 0 0 10px #ffcc00; }
+        .stat { font-size: 24px; color: #0f0; margin: 10px 0; }
+        button { background: #ffcc00; color: #000; border: none; padding: 15px 30px; font-weight: bold; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="mod-box">
+        <h1>SUBWAY MOD V1</h1>
+        <div class="stat">COINS: 999,999,999</div>
+        <div class="stat">KEYS: 999,999,999</div>
+        <button onclick="injectMod()">INJECT MODS</button>
+    </div>
+
+    <script>
+        function injectMod() {
+            // Forces max values into the common storage keys for Subway Surfers
+            localStorage.setItem('subway_surfers_coins', '999999999');
+            localStorage.setItem('subway_surfers_keys', '999999999');
+            alert("MAX COINS & KEYS INJECTED!");
+        }
+    </script>
+</body>
+</html>

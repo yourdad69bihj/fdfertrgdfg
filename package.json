@@ -1,0 +1,14 @@
+{
+  "name": "subway-mod-elite",
+  "version": "1.0.0",
+  "main": "main.js",
+  "androidjs": {
+    "name": "Subway Mod Elite",
+    "package": "com.jordan.subwaymod",
+    "icon": "./assets/icon.png",
+    "type": "webview",
+    "permissions": [
+      "android.permission.INTERNET"
+    ]
+  }
+}
